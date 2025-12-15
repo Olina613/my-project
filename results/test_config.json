@@ -1,0 +1,19 @@
+{
+    "exp_name": "test",
+    "clustering_method": "gat",
+    "seed": 42,
+    "dataset": "cifar10",
+    "dirichlet_alpha": 0.3,
+    "num_clients": 20,
+    "num_edges": 5,
+    "local_pretrain_epochs": 20,
+    "hfl_total_rounds": 5,
+    "local_epochs": 5,
+    "edge_aggregation": 1,
+    "frac": 1.0,
+    "batch_size": 20,
+    "cnn_lr": 0.01,
+    "cnn_momentum": 0.9,
+    "temperature": 0.1,
+    "device": "cuda:0"
+}
